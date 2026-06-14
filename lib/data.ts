@@ -16,7 +16,11 @@ export const collections = [
       "Ceremonial dishdasha crafted for grand majlis evenings, national celebrations, and occasions where presence must be unmistakable.",
     detail: "Hand-finished collars, luminous cotton, discreet ceremonial accents.",
     narrative:
-      "A formal expression of Omani prestige, cut for men who understand that ceremony requires control, restraint, and a garment with quiet gravity."
+      "A formal expression of Omani prestige, cut for men who understand that ceremony requires control, restraint, and a garment with quiet gravity.",
+    story:
+      "Built around commanding stillness, the Royal Collection is tailored for national occasions, family majlis evenings, and ceremonial rooms where every detail must feel deliberate.",
+    fabricHighlights: ["Pearl cotton", "Luminous silk blend", "Structured collar canvas"],
+    specifications: ["Ceremonial collar balance", "Hand-finished cuffs", "Private monogram option", "Formal fall inspection"]
   },
   {
     slug: "executive-collection",
@@ -27,18 +31,26 @@ export const collections = [
       "A precise business wardrobe for boardrooms, private offices, and men who treat elegance as part of their authority.",
     detail: "Clean silhouettes, fast crease recovery, executive-grade finishing.",
     narrative:
-      "Designed for principals, executives, and advisors who move between offices, private meetings, and formal appointments without losing composure."
+      "Designed for principals, executives, and advisors who move between offices, private meetings, and formal appointments without losing composure.",
+    story:
+      "The Executive Collection is calibrated for travel, boardroom presence, and long days that require immaculate structure without visual noise.",
+    fabricHighlights: ["Executive cotton", "Crease recovery weave", "Climate-balanced lining"],
+    specifications: ["Boardroom silhouette", "Travel-ready drape", "Soft shoulder control", "Priority production route"]
   },
   {
     slug: "signature-collection",
-    title: "Signature Collection",
+    title: "Wedding Collection",
     image: imageSet.lifestyle,
-    mood: "House Style / Everyday Distinction",
+    mood: "Wedding / Family Ceremony / Evening",
     description:
-      "The house identity: refined Omani lines, balanced proportions, and quiet details made for everyday distinction.",
-    detail: "Balanced collar structure, calibrated cuffs, soft ivory palette.",
+      "A graceful ceremonial wardrobe for weddings, family receptions, and evenings where elegance should feel radiant but never excessive.",
+    detail: "Soft ivory palette, luminous drape, ceremonial cuffs, refined collar structure.",
     narrative:
-      "The purest statement of the house: precise, calm, and made to be worn often by men who want luxury to feel natural."
+      "A composed wedding expression for grooms, fathers, and honoured guests who want the garment to carry light, dignity, and emotional permanence.",
+    story:
+      "The Wedding Collection is treated like a private ceremony in cloth: fabric is selected for light, photography, movement, and the quiet confidence required on a significant day.",
+    fabricHighlights: ["Soft ivory cotton", "Silk-lustre blend", "Photographic pearl finish"],
+    specifications: ["Wedding consultation", "Ceremonial cuff finish", "Family set coordination", "Final press presentation"]
   },
   {
     slug: "heritage-collection",
@@ -49,18 +61,26 @@ export const collections = [
       "Traditional craftsmanship interpreted with modern luxury restraint, preserving the dignity of Omani dress.",
     detail: "Heritage-inspired stitching, atelier construction, premium cottons.",
     narrative:
-      "A respectful interpretation of Omani identity, shaped through handwork, proportion, and details that feel inherited rather than decorated."
+      "A respectful interpretation of Omani identity, shaped through handwork, proportion, and details that feel inherited rather than decorated.",
+    story:
+      "Heritage is expressed through proportion, restraint, and handwork rather than ornament, giving the collection a sense of continuity and cultural precision.",
+    fabricHighlights: ["Premium Omani cotton", "Heritage hand-stitch", "Matte ceremonial weave"],
+    specifications: ["Atelier handwork", "Traditional collar discipline", "Heritage stitch mapping", "Archive-inspired finishing"]
   },
   {
     slug: "imperial-vip-collection",
-    title: "Imperial VIP Collection",
+    title: "VIP Bespoke Collection",
     image: imageSet.fabric,
     mood: "Private / Rare / Invitation",
     description:
       "A private collection for members, produced with rare fabrics, dedicated advisory, and invitation-only finishing options.",
     detail: "Rare imported fabrics, personal advisor, private delivery.",
     narrative:
-      "The most discreet collection, reserved for clients who expect rare cloth, private fittings, and a wardrobe handled with concierge precision."
+      "The most discreet collection, reserved for clients who expect rare cloth, private fittings, and a wardrobe handled with concierge precision.",
+    story:
+      "The VIP Bespoke Collection is managed as a private wardrobe service, with limited fabrics, appointment discretion, and advisory attention from first request to delivery.",
+    fabricHighlights: ["Rare imported cotton", "Limited silk blend", "Private fabric reserve"],
+    specifications: ["Dedicated advisor", "After-hours fitting", "Concierge delivery", "Invitation-only finishing"]
   }
 ];
 
@@ -167,29 +187,75 @@ export const fabrics = [
 
 export const memberships = [
   {
-    name: "Silver Elite",
+    name: "Silver",
     tone: "silver",
-    price: "Private Access",
+    price: "OMR 500+",
+    badge: "Essential Privilege",
     description:
-      "Designed for loyal clients who want faster service, elevated support, and early access to seasonal fabrics.",
-    benefits: ["Priority Service", "Private Appointments", "Fabric Previews", "Express Alterations"]
+      "A refined entry into the house for clients who want reliable priority, private fitting access, and a more considered tailoring rhythm.",
+    benefits: ["Private fitting", "Priority tailoring", "VIP consultation", "Complimentary delivery", "Seasonal fabric preview"]
   },
   {
-    name: "Gold Prestige",
+    name: "Gold",
     tone: "gold",
-    price: "By Invitation",
+    price: "OMR 900+",
+    badge: "Preferred House Client",
     description:
-      "A higher-touch membership with dedicated advisory, refined wardrobe planning, and VIP appointment control.",
-    benefits: ["Personal Advisor", "VIP Access", "Priority Production", "Seasonal Wardrobe Review"]
+      "A higher-touch membership for men who need sharper appointment control, wardrobe planning, and access to more selective finishing.",
+    benefits: ["Private fitting", "Priority tailoring", "VIP consultation", "Complimentary delivery", "Exclusive events access"]
   },
   {
-    name: "Imperial Black",
-    tone: "black",
-    price: "House Circle",
+    name: "Royal Elite",
+    tone: "royal",
+    price: "By Invitation",
+    badge: "Private Atelier Priority",
     description:
-      "The most private tier, built for principals, family offices, and men who require concierge tailoring without friction.",
-    benefits: ["Concierge Support", "Private Fittings", "Rare Fabrics", "Doorstep Delivery", "After-Hours Atelier"]
+      "A discreet privilege tier for principals, family offices, and clients who expect the atelier to prepare around their calendar.",
+    benefits: ["Dedicated advisor", "After-hours private fitting", "Priority tailoring", "VIP consultation", "Exclusive events access"]
+  },
+  {
+    name: "Diamond",
+    tone: "diamond",
+    price: "House Circle",
+    badge: "Concierge Wardrobe",
+    description:
+      "The most private circle, built for rare fabric access, concierge wardrobe handling, and appointments arranged with absolute discretion.",
+    benefits: ["Personal concierge", "Rare fabric reserve", "Private fitting", "Complimentary delivery", "Invitation-only previews"]
   }
+];
+
+export const consultationTimeline = [
+  {
+    number: "01",
+    title: "Private Request",
+    description:
+      "The concierge records occasion, preferred timing, privacy requirements, and whether the visit is for ceremony, business, or wardrobe planning."
+  },
+  {
+    number: "02",
+    title: "Room Preparation",
+    description:
+      "A private advisor prepares fabric trays, measurement references, collar directions, and a recommended production calendar before arrival."
+  },
+  {
+    number: "03",
+    title: "Atelier Appointment",
+    description:
+      "The fitting is conducted with master tailoring attention, quiet service, and clear guidance on fabric, fall, finishing, and delivery."
+  },
+  {
+    number: "04",
+    title: "Concierge Follow-Up",
+    description:
+      "The house confirms production details through the client's preferred private channel, including a WhatsApp placeholder for rapid coordination."
+  }
+];
+
+export const consultationHighlights = [
+  "VIP concierge messaging",
+  "WhatsApp appointment placeholder",
+  "Private fitting room preparation",
+  "Fabric and occasion advisory"
 ];
 
 export const features = [
